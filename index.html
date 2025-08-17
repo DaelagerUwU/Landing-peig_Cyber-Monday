@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Monday - Landing Page</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <section class="banner">
+      <img 
+        src="banner-desktop_1920x500.png" 
+        alt="Cyber Monday Banner" 
+        class="banner-img"
+      >
+    </section>
+  </header>
+  <style>
+    @media (max-width: 600px) {
+      .banner-img {
+        content: url("Texto (1080 x 1350 px).png");
+      }
+    }
+  </style>
+
+  <main>
+    <section class="countdown">
+      <h2>EMPIEZA EL EVENTO EN:</h2>
+      <div id="timer"></div>
+    </section>
+
+    <section class="faq">
+      <h2>Preguntas Frecuentes</h2>
+      <details>
+        <summary>¿Cuándo empieza el Cyber Monday?</summary>
+        <p>El 4 de noviembre a las 00:00hs (UTC-3).</p>
+      </details>
+      <details>
+        <summary>¿Cómo puedo aprovechar las ofertas?</summary>
+        <p>Registrate con tu mail para recibir las mejores ofertas directamente.</p>
+      </details>
+      <details>
+        <summary>UwU?</summary>
+        <p>U///w///U</p>
+      </details>
+      <details>
+        <summary>¿Puedo comprar desde mi celular?</summary>
+        <p>Sí, la página está diseñada para adaptarse a cualquier dispositivo.</p>
+      </details>
+    </section>
+
+</section>
+  
+    <section class="newsletter" style="text-align: center;">
+        <h2>NO TE PIERDAS LA OFFFFFERRRRTA!</h2>
+        <p>Suscribete y recibí notificaciones de las mejores promociones!</p>
+        <form id="newsletter-form">
+            <input type="email" placeholder="Ingresa tu email" required>
+            <button type="submit">Suscribirme</button>
+        </form>
+    </section>
+
+  <footer>
+    <p>&copy; 2025 Cyber Monday - Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    const countdown = () => {
+      const eventDate = new Date("2025-11-04T00:00:00-03:00").getTime();
+      const now = new Date().getTime();
+      const timeLeft = eventDate - now;
+
+      const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+      document.getElementById("timer").innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+
+      if (timeLeft < 0) {
+        document.getElementById("timer").innerHTML = "¡Ya empezó el Cyber Monday!";
+      }
+    };
+
+    setInterval(countdown, 1000);
+  </script>
+</body>
+</html>

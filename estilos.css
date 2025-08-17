@@ -1,0 +1,70 @@
+:root {
+  --color-principal: #7300e6;
+  --color-secundario: #00ccff;
+  --fuente-principal: 'Prompt', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente-principal);
+  background-color: #fff;
+  color: #333;
+}
+
+header .banner img {
+  width: 100%;
+  display: block;
+}
+
+.countdown {
+  text-align: center;
+  padding: 2rem;
+  background-color: var(--color-principal);
+  color: white;
+}
+
+.countdown h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+#timer {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.faq {
+  padding: 2rem;
+  background-color: #f0f0f0;
+}
+
+.faq h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.faq details {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: white;
+}
+
+.suscripcion {
+  padding: 2rem;
+  background-color: var(--color-secundario);
+  color: #fff;
+  text-align: center;
+}
+
+.suscripcion h2 {
+  font-size: 2rem;
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
